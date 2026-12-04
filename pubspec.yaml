@@ -1,0 +1,59 @@
+name: trivia_saurios
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  audioplayers: ^6.8.1
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/iconos/trivia_saurios.png"
+  windows:
+    generate: true
+    image_path: "assets/iconos/trivia_saurios.png"
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/iconos/
+    - assets/audios/
+
+  fonts:
+    - family: Archer
+      fonts:
+        - asset: assets/fonts/archer-2/ArcherHairlinePro.otf
+          weight: 100
+        - asset: assets/fonts/archer-2/ArcherXLightPro.otf
+          weight: 200
+        - asset: assets/fonts/archer-2/ArcherLightPro.otf
+          weight: 300
+        - asset: assets/fonts/archer-2/ArcherLightItalPro.otf
+          weight: 300
+          style: italic
+        - asset: assets/fonts/archer-2/ArcherBookPro.otf
+          weight: 400
+        - asset: assets/fonts/archer-2/ArcherBookItalPro.otf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/archer-2/ArcherMediumPro.otf
+          weight: 500
+        - asset: assets/fonts/archer-2/ArcherSemiboldPro.otf
+          weight: 600
+        - asset: assets/fonts/archer-2/ArcherBoldPro.otf
+          weight: 700
